@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu>
+  <menuitem label="Eventos">
+    <icon>fa:calendar-alt fa-fw</icon>
+    <action>EventoPublicoCalendarFormView</action>
+  </menuitem>
+  <menuitem label="Livros">
+    <icon>fa:book fa-fw</icon>
+    <action>LivroSearchList</action>
+  </menuitem>
+  <menuitem label="Login">
+    <icon>fas:shield-alt fa-fw</icon>
+    <menu>
+      <menuitem label="Login usuário">
+        <icon>fa:sign-in-alt fa-fw</icon>
+        <action>UsuarioLoginForm</action>
+      </menuitem>
+      <menuitem label="Login administrativo">
+        <icon>fa:sign-in-alt fa-fw</icon>
+        <action>LoginForm</action>
+      </menuitem>
+      <menuitem label="_t{Create account}">
+        <icon>fa:user-plus fa-fw</icon>
+        <action>SystemRegistrationForm</action>
+      </menuitem>
+      <menuitem label="_t{Reset password}">
+        <icon>fa:eraser fa-fw</icon>
+        <action>SystemRequestPasswordResetForm</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+</menu>

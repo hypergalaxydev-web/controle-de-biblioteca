@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu>
+  <menuitem label="Livros">
+    <icon>fas:book fa-fw </icon>
+    <action>LivroSearchList#method=onShow</action>
+    <menu>  
+                </menu>
+  </menuitem>
+  <menuitem label="Circulação">
+    <icon>fas:exchange-alt fa-fw </icon>
+    <menu>
+      <menuitem label="Devolver">
+        <icon>far:circle fa-fw </icon>
+        <action>ItemRetiradaCardList#method=onShow</action>
+      </menuitem>
+      <menuitem label="Retirar">
+        <icon>far:circle fa-fw </icon>
+        <action>RetiradaForm#method=onShow</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Catálogo">
+    <icon>fas:book fa-fw </icon>
+    <menu>
+      <menuitem label="Livros">
+        <icon>far:circle fa-fw </icon>
+        <action>LivroList#method=onShow</action>
+      </menuitem>
+      <menuitem label="Etiquetas">
+        <icon>far:circle fa-fw </icon>
+        <action>ItemBarCode#method=onShow</action>
+      </menuitem>
+      <menuitem label="Descarte">
+        <icon>far:circle fa-fw </icon>
+        <action>DescarteForm#method=onShow</action>
+      </menuitem>
+      <menuitem label="Kanban">
+        <icon>far:circle fa-fw </icon>
+        <action>ItemKanbanView#method=onShow</action>
+      </menuitem>
+      <menuitem label="Configurações">
+        <icon>fas:cogs fa-fw </icon>
+        <menu>
+          <menuitem label="Assuntos">
+            <icon>far:circle fa-fw </icon>
+            <action>AssuntoHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Classificações">
+            <icon>far:circle fa-fw </icon>
+            <action>ClassificacaoHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Coleções">
+            <icon>far:circle fa-fw </icon>
+            <action>ColecaoHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Editoras">
+            <icon>far:circle fa-fw </icon>
+            <action>EditoraHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Estados">
+            <icon>far:circle fa-fw </icon>
+            <action>EstadoItemHeaderList#method=onShow</action>
+          </menuitem>
+        </menu>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Relatórios">
+    <icon>fas:tachometer-alt fa-fw </icon>
+    <menu>
+      <menuitem label="Dashboard">
+        <icon>far:circle fa-fw </icon>
+        <action>Dashboard#method=onShow</action>
+      </menuitem>
+      <menuitem label="Livros">
+        <icon>far:circle fa-fw </icon>
+        <action>LivroReport#method=onShow</action>
+      </menuitem>
+      <menuitem label="Usuários">
+        <icon>far:circle fa-fw </icon>
+        <action>UsuarioReport#method=onShow</action>
+      </menuitem>
+      <menuitem label="Retiradas">
+        <icon>far:circle fa-fw </icon>
+        <action>RetiradaReport#method=onShow</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Gerencial">
+    <icon>fas:users fa-fw </icon>
+    <menu>
+      <menuitem label="Usuários">
+        <icon>far:circle fa-fw </icon>
+        <action>UsuarioList#method=onShow</action>
+      </menuitem>
+      <menuitem label="Eventos">
+        <icon>far:circle fa-fw </icon>
+        <action>EventoCalendarFormView</action>
+      </menuitem>
+      <menuitem label="Envio de e-mail em lote">
+        <icon>far:circle fa-fw </icon>
+        <action>EmailLoteForm#method=onShow</action>
+      </menuitem>
+      <menuitem label="Configurações">
+        <icon>fas:cogs fa-fw </icon>
+        <menu>
+          <menuitem label="Gerar dados">
+            <icon>fas:database fa-fw </icon>
+            <action>GerarDados#method=onShow</action>
+          </menuitem>
+          <menuitem label="Categorias">
+            <icon>far:circle fa-fw </icon>
+            <action>CategoriaHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Cidades">
+            <icon>far:circle fa-fw </icon>
+            <action>CidadeHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Estados">
+            <icon>far:circle fa-fw </icon>
+            <action>EstadoHeaderList#method=onShow</action>
+          </menuitem>
+          <menuitem label="Templates">
+            <icon>far:circle fa-fw </icon>
+            <action>TemplateHeaderList#method=onShow</action>
+          </menuitem>
+        </menu>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Retiradas">
+    <icon>fas:bookmark fa-fw </icon>
+    <menu>
+      <menuitem label="Histórico">
+        <icon>far:circle fa-fw </icon>
+        <action>HistoricoRetiradaList#method=onShow</action>
+      </menuitem>
+      <menuitem label="Pendentes">
+        <icon>far:circle fa-fw </icon>
+        <action>RetiradaPendenteList#method=onShow</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="_t{Administration}">
+    <icon>fas:home fa-fw</icon>
+    <menu>
+      <menuitem label="Dashboard">
+        <icon>fas:tachometer-alt fa-fw</icon>
+        <action>SystemAdministrationDashboard</action>
+      </menuitem>
+      <menuitem label="_t{Programs}">
+        <icon>far:file-code fa-fw</icon>
+        <action>SystemProgramList</action>
+      </menuitem>
+      <menuitem label="_t{Groups}">
+        <icon>fas:users fa-fw</icon>
+        <action>SystemGroupList</action>
+      </menuitem>
+      <menuitem label="_t{Units}">
+        <icon>fas:university fa-fw</icon>
+        <action>SystemUnitList</action>
+      </menuitem>
+      <menuitem label="_t{Users}">
+        <icon>fas:user fa-fw</icon>
+        <action>SystemUserList</action>
+      </menuitem>
+      <menuitem label="_t{Database explorer}">
+        <icon>fas:database fa-fw</icon>
+        <action>SystemDatabaseExplorer</action>
+      </menuitem>
+      <menuitem label="_t{SQL Panel}">
+        <icon>fas:table fa-fw</icon>
+        <action>SystemSQLPanel</action>
+      </menuitem>
+      <menuitem label="_t{Menu editor}">
+        <icon>far:edit fa-fw</icon>
+        <action>SystemMenuEditor</action>
+      </menuitem>
+      <menuitem label="PHP Info">
+        <icon>fas:info-circle fa-fw</icon>
+        <action>SystemPHPInfoView</action>
+      </menuitem>
+      <menuitem label="System Information">
+        <icon>fas:desktop fa-fw</icon>
+        <action>SystemInformationView</action>
+      </menuitem>
+      <menuitem label="_t{Preferences}">
+        <icon>fas:cog fa-fw</icon>
+        <action>SystemPreferenceForm#method=onEdit</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="_t{Documents}">
+    <icon>far:file-alt fa-fw</icon>
+    <menu>
+      <menuitem label="_t{Send document}">
+        <icon>fas:cloud-upload-alt fa-fw</icon>
+        <action>SystemDocumentUploadForm</action>
+      </menuitem>
+      <menuitem label="_t{My documents}">
+        <icon>fas:archive fa-fw</icon>
+        <action>SystemDocumentList</action>
+      </menuitem>
+      <menuitem label="_t{Shared with me}">
+        <icon>fas:share-alt fa-fw</icon>
+        <action>SystemSharedDocumentList</action>
+      </menuitem>
+      <menuitem label="_t{Categories}">
+        <icon>fas:th fa-fw</icon>
+        <action>SystemDocumentCategoryFormList</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Logs">
+    <icon>fas:desktop fa-fw</icon>
+    <menu>
+      <menuitem label="Dashboard">
+        <icon>fas:tachometer-alt fa-fw</icon>
+        <action>SystemLogDashboard</action>
+      </menuitem>
+      <menuitem label="_t{Access Log}">
+        <icon>fas:key fa-fw</icon>
+        <action>SystemAccessLogList</action>
+      </menuitem>
+      <menuitem label="_t{Change Log}">
+        <icon>fas:film fa-fw</icon>
+        <action>SystemChangeLogView</action>
+      </menuitem>
+      <menuitem label="_t{SQL Log}">
+        <icon>fas:database fa-fw</icon>
+        <action>SystemSqlLogList</action>
+      </menuitem>
+      <menuitem label="_t{Request Log}">
+        <icon>fas:globe fa-fw</icon>
+        <action>SystemRequestLogList</action>
+      </menuitem>
+      <menuitem label="_t{PHP Log}">
+        <icon>fas:exclamation-triangle fa-fw</icon>
+        <action>SystemPHPErrorLogView</action>
+      </menuitem>
+      <menuitem label="Session dump">
+        <icon>fas:code fa-fw</icon>
+        <action>SystemSessionDumpView</action>
+      </menuitem>
+    </menu>
+  </menuitem>
+  <menuitem label="Logout">
+    <icon>fas:sign-out-alt fa-fw</icon>
+    <action>LoginForm#method=onLogout#static=1</action>
+  </menuitem>
+</menu>
